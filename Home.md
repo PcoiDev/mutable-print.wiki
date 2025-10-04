@@ -1,6 +1,6 @@
 Edit printed terminal text using ANSI escape codes.
 
-## Why Mutable Print?
+# Why Mutable Print?
 
 Traditional `print()` writes output that cannot be changed once printed.
 `mutable-print` fixes that you can **modify**, **replace**, **append**, **clear**, or **transform** text after it’s been printed.
@@ -13,7 +13,7 @@ Perfect for:
 
 All achieved using ANSI escape sequences to move the cursor and redraw content.
 
-## Installation
+# Installation
 
 ```bash
 pip install mutable-print

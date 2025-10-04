@@ -1,5 +1,3 @@
-# mutable-print
-
 Edit printed terminal text using ANSI escape codes.
 
 ## Why Mutable Print?

@@ -1,4 +1,4 @@
-### `mutable_print`
+# `mutable_print`
 
 Creates a **mutable print object**, prints the initial content immediately, and returns a handle to modify it later.
 
@@ -9,7 +9,7 @@ line = mutable_print("Loading...", flush=True)
 line("Done!")  # Update the same printed line
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
@@ -19,13 +19,13 @@ line("Done!")  # Update the same printed line
 | `file` | `TextIO` | `sys.stdout` | Output stream |
 | `flush` | `bool` | `False` | Whether to flush immediately |
 
-#### Returns
+## Returns
 
 A `mutable_print` instance that can be updated or transformed.
 
 ---
 
-### `__call__`
+# `__call__`
 
 Update the content and **reprint** from this line onward.
 
@@ -33,7 +33,7 @@ Update the content and **reprint** from this line onward.
 line("Processing...", sep=" ", end="\n")
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
@@ -43,7 +43,7 @@ line("Processing...", sep=" ", end="\n")
 
 ---
 
-### `replace`
+# `replace`
 
 Replace all (or a limited number of) occurrences of a substring in the current content.
 
@@ -51,7 +51,7 @@ Replace all (or a limited number of) occurrences of a substring in the current c
 line.replace("fail", "success", 1)
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
@@ -61,7 +61,7 @@ line.replace("fail", "success", 1)
 
 ---
 
-### `append`
+# `append`
 
 Append text to the **end** of the content.
 
@@ -69,7 +69,7 @@ Append text to the **end** of the content.
 line.append("...done")
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Description |
 |------|------|-------------|
@@ -77,7 +77,7 @@ line.append("...done")
 
 ---
 
-### `prepend`
+# `prepend`
 
 Prepend text to the **beginning** of the content.
 
@@ -85,7 +85,7 @@ Prepend text to the **beginning** of the content.
 line.prepend("[INFO]")
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Description |
 |------|------|-------------|
@@ -93,7 +93,7 @@ line.prepend("[INFO]")
 
 ---
 
-### `clear`
+# `clear`
 
 Clear the current content (sets it to an empty string).
 
@@ -103,7 +103,7 @@ line.clear()
 
 ---
 
-### `set`
+# `set`
 
 Replace the entire content with new text.
 
@@ -111,7 +111,7 @@ Replace the entire content with new text.
 line.set("New content")
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Description |
 |------|------|-------------|
@@ -119,7 +119,7 @@ line.set("New content")
 
 ---
 
-### `upper`
+# `upper`
 
 Convert the current content to **uppercase**.
 
@@ -129,7 +129,7 @@ line.upper()
 
 ---
 
-### `lower`
+# `lower`
 
 Convert the current content to **lowercase**.
 
@@ -139,7 +139,7 @@ line.lower()
 
 ---
 
-### `regex_replace`
+# `regex_replace`
 
 Perform a **regular expression** substitution on the content.
 
@@ -147,7 +147,7 @@ Perform a **regular expression** substitution on the content.
 line.regex_replace(r"\d+", "42")
 ```
 
-#### Parameters
+## Parameters
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
@@ -157,7 +157,7 @@ line.regex_replace(r"\d+", "42")
 
 ---
 
-### `get`
+# `get`
 
 Retrieve the current content.
 
@@ -167,13 +167,13 @@ text = line.get()
 
 ---
 
-### `__str__`
+# `__str__`
 
 String representation of the current content. Called automatically by `str(line)`.
 
 ---
 
-### `__repr__`
+# `__repr__`
 
 Developer-friendly representation of the object:
 

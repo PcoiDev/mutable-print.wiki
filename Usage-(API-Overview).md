@@ -1,4 +1,4 @@
-### `mutable_print(*args: Any, sep: str = " ", end: str = "\n", file: Optional[TextIO] = None, flush: bool = False) -> mutable_print`
+### `mutable_print`
 
 Creates a **mutable print object**, prints the initial content immediately, and returns a handle to modify it later.
 
@@ -25,7 +25,7 @@ A `mutable_print` instance that can be updated or transformed.
 
 ---
 
-### `__call__(*args: Any, sep: str = " ", end: str = "\n") -> None`
+### `__call__`
 
 Update the content and **reprint** from this line onward.
 
@@ -43,7 +43,7 @@ line("Processing...", sep=" ", end="\n")
 
 ---
 
-### `replace(old: str, new: str, count: int = -1) -> mutable_print`
+### `replace`
 
 Replace all (or a limited number of) occurrences of a substring in the current content.
 
@@ -61,7 +61,7 @@ line.replace("fail", "success", 1)
 
 ---
 
-### `append(*text: str) -> mutable_print`
+### `append`
 
 Append text to the **end** of the content.
 
@@ -77,7 +77,7 @@ line.append("...done")
 
 ---
 
-### `prepend(*text: str) -> mutable_print`
+### `prepend`
 
 Prepend text to the **beginning** of the content.
 
@@ -93,7 +93,7 @@ line.prepend("[INFO]")
 
 ---
 
-### `clear() -> mutable_print`
+### `clear`
 
 Clear the current content (sets it to an empty string).
 
@@ -103,7 +103,7 @@ line.clear()
 
 ---
 
-### `set(*text: str) -> mutable_print`
+### `set`
 
 Replace the entire content with new text.
 
@@ -119,7 +119,7 @@ line.set("New content")
 
 ---
 
-### `upper() -> mutable_print`
+### `upper`
 
 Convert the current content to **uppercase**.
 
@@ -129,7 +129,7 @@ line.upper()
 
 ---
 
-### `lower() -> mutable_print`
+### `lower`
 
 Convert the current content to **lowercase**.
 
@@ -139,7 +139,7 @@ line.lower()
 
 ---
 
-### `regex_replace(pattern: str | re.Pattern[str], replacement: str, flags: int = 0) -> mutable_print`
+### `regex_replace`
 
 Perform a **regular expression** substitution on the content.
 
@@ -157,7 +157,7 @@ line.regex_replace(r"\d+", "42")
 
 ---
 
-### `get() -> str`
+### `get`
 
 Retrieve the current content.
 
@@ -167,13 +167,13 @@ text = line.get()
 
 ---
 
-### `__str__() -> str`
+### `__str__`
 
 String representation of the current content. Called automatically by `str(line)`.
 
 ---
 
-### `__repr__() -> str`
+### `__repr__`
 
 Developer-friendly representation of the object:
 

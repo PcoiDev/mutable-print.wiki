@@ -20,3 +20,13 @@ All achieved using ANSI escape sequences to move the cursor and redraw content.
 ```bash
 pip install mutable-print
 ```
+
+## How it works?
+
+Internally, mutable-print:
+- Keeps a **global list** of all printed lines.
+- Calculates the cursor position relative to past prints.
+- Moves the cursor up using `\033[A` and clears lines with `\033[2K`.
+- Reprints from the updated index to maintain correct order.
+
+This enables **retroactive edits** even after printing additional lines.

@@ -1,0 +1,6 @@
+1. [Basic Update](https://github.com/PcoiDev/mutable-print/blob/main/examples/basic-update.py)
+2. [Clean and Efficient Loading](https://github.com/PcoiDev/mutable-print/blob/main/examples/loading-dots.py)
+3. [Replace Text](https://github.com/PcoiDev/mutable-print/blob/main/examples/replace.py)
+4. [Append / Prepend](https://github.com/PcoiDev/mutable-print/blob/main/examples/append-preend.py)
+5. [Clearing and Retrieving Content](https://github.com/PcoiDev/mutable-print/blob/main/examples/clear.py)
+6. [Colored Text](https://github.com/PcoiDev/mutable-print/blob/main/examples/colors.py)
